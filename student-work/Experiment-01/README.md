@@ -1,4 +1,4 @@
-\# Experiment 1: Git Essentials
+# Experiment 1: Git Essentials
 
 
 
@@ -8,13 +8,13 @@ Experiment Number: 01
 
 
 
-\## Aim
+## Aim
 
 To perform basic Git operations.
 
 
 
-\## Student Details
+## Student Details
 
 Name: Josna John
 
@@ -22,7 +22,7 @@ Register Number: URK24CS1087
 
 
 
-\## Git Operations
+## Git Operations
 
 1\. Git Configuration
 
@@ -42,13 +42,13 @@ Register Number: URK24CS1087
 
 
 
-\## Result
+## Result
 
 Git operations were successfully performed.
 
 
 
-\## Feature Update
+## Feature Update
 
 This content was added using a separate Git branch.
 
